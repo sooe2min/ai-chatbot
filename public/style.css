@@ -32,6 +32,13 @@ h1 {
   text-align: center;
 }
 
+.guide {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin-top: 4px;
+}
+
 .chat-box {
   flex: 1;
   overflow-y: auto;
